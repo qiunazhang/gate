@@ -51,27 +51,28 @@ DEFAULT_VPNGATE_API = "http://www.vpngate.net/api/iphone/"
 DEFAULT_VPNGATE_MIRROR = (
     "https://raw.githubusercontent.com/fdciabdul/Vpngate-Scraper-API/main/json/data.json"
 )
-DEFAULT_OPTIMAL_API = ""
+DEFAULT_OPTIMAL_API = "https://cf.090227.xyz/ct?ips=6&port=443"
 
 # 占位符检测：命中任意一个就认为用户还没配置
 PLACEHOLDER_MARKERS = ("你的", "YOUR_", "YOUR-", "example.com", "yourdomain")
 
 # 静态优选域名池（可用 EDGE_HOSTS 整体覆盖）
 DEFAULT_EDGE_HOSTS = [
-    "saas.sin.fan:443",
-    "www.mfyx.cn:443",
-    "cf.nyanya.moe:443",
-    "cf.877774.xyz:443",
-    "cdn.204910.best:443",
-    "cdn.ctn32.us.kg:443",
-    "p.etime.vip:443",
-    "cmcc.vvvv.ee:443",
-    "cfsaas.080112.xyz:443",
-    "cdn.aneko.ink:443",
-    "hk.cf.3666888.xyz:443",
-    "best.hzample.kdns.fr:443",
-    "ctsg.cfyx.aliyun.20237737.xyz:443",
-    "china-unicom.cname.cloudflare.468123.xyz:443",
+    "www.shopify.com:2083",
+    "www.sage.com:8443",
+    "jobsdb.com:443",
+    "www.giannidelprete.it:2096",
+    "staticdelivery.nexusmods.com:2083",
+    "www.dbs.com.sg:2087",
+    "www.akasantech.com:8443",
+    "serviceshub.samsclub.com:443",
+    "www.sloomb.com:8443",
+    "api.gzcrtw.com:2096",
+    "bbs.alipansou.com:2087",
+    "eii.at:2053",
+    "saas.sin.fan:2053",
+    "jellyfin.roddy.eu.cc:443",
+    "saas.072159.xyz:2053",
 ]
 
 DATA_CENTER_ORG_KEYWORDS = [
